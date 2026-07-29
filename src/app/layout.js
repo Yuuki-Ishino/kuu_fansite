@@ -3,9 +3,9 @@ import Footer from "./components/Footer";
 import "../styles/globals.css";
 
 export const metadata = {
-  title: "くう | Dream & Dream",
-  description: "Dream & Dream「くう」の自作ファンサイト。ライブ情報、イベント、会場案内などを掲載。",
-  metadataBase: new URL("https://kuu-fansite.vercel.app"),
+  title: "Kuu | Dream & Dream",
+  description: "Dream & Dream「Kuu」の自作ファンサイト。ライブ情報、イベント、会場案内などを掲載。",
+  metadataBase: new URL("https://kuu-dd.vercel.app"),
 
   keywords: [
     "くう",
@@ -21,18 +21,18 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "くう | Dream & Dream",
+    title: "Kuu | Dream & Dream",
     description: "メンズ地下アイドル Dream & Dream「くう」の自作ファンサイト。",
-    url: "https://kuu-fansite.vercel.app",
-    siteName: "くう Fan Site",
+    url: "https://kuu-dd.vercel.app",
+    siteName: "Kuu Fan Site",
     locale: "ja_JP",
     type: "website",
     images: [
       {
-        url: "/images/top_meta.jpg",
+        url: "https://kuu-dd.vercel.app/images/top_meta.jpg",
         width: 1200,
         height: 630,
-        alt: "くう Dream & Dream",
+        alt: "Kuu Dream & Dream",
       },
     ],
   },
