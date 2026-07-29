@@ -30,33 +30,6 @@ export default async function Page({ searchParams }) {
         {/* ② アコーディオンセクション */}
         <div className="space-y-4">
 
-          <h2 className="font-bold">吉祥寺エリア</h2>
-          <Accordion
-            id="grandslam" 
-            title="📍GRAND SLAM - グランドスラム"
-            isOpen={open === "grandslam"}
-          >
-            <div className="flex items-center justify-between mb-2">
-              <p>最寄駅：吉祥寺駅 （ 徒歩 5分 ）</p>
-              <ShareButton id="grandslam" />
-            </div>
-            
-            <div className="w-full aspect-video">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.862805179789!2d139.5801924!3d35.704993599999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018ef005a408ad7%3A0x33579fd9f3159f07!2z77yn77yy77yh77yu77ykIO-8s--8rO-8oe-8re-8iOOCsOODqeOCueODqeODu-OCsOODqeODs-ODieOCueODqeODoO-8iQ!5e0!3m2!1sja!2sjp!4v1772574149228!5m2!1sja!2sjp"
-                className="w-full h-full rounded-lg"
-                style={{ border: 0 }}
-                allowFullScreen
-                loading="lazy"
-              ></iframe>
-              
-              <div className="flex justify-center pt-5">
-                <Button href="https://maps.app.goo.gl/j1C4rXwoygNtB9MK8?g_st=ic">地図アプリで見る</Button>
-              </div>
-
-            </div>
-          </Accordion>
-
           <h2 className="font-bold">新宿エリア</h2>
           <Accordion 
             id="science"
@@ -111,13 +84,13 @@ export default async function Page({ searchParams }) {
           </Accordion>
 
           <Accordion 
-            id="headpower"
-            title="📍HEAD POWER - ヘッドパワー"
-            isOpen={open === "headpower"}
+            id="sheadpower"
+            title="📍SHINJUKU HEAD POWER - 新宿ヘッドパワー"
+            isOpen={open === "sheadpower"}
           >
             <div className="flex items-center justify-between mb-2">
               <p>最寄駅：東新宿駅 （ 徒歩 6分 ）</p>
-              <ShareButton id="headpower" />
+              <ShareButton id="sheadpower" />
             </div>
 
             <div className="w-full aspect-video">
@@ -319,6 +292,32 @@ export default async function Page({ searchParams }) {
 
             </div>
           </Accordion>
+          
+          <Accordion 
+            id="one5"
+            title="📍SHIBUYA ONE5 - ONE5"
+            isOpen={open === "one5"}
+          >
+            <div className="flex items-center justify-between mb-2">
+              <p>最寄駅：渋谷駅 （ 徒歩 5分 ）</p>
+              <ShareButton id="one5" />
+            </div>
+
+            <div className="w-full aspect-video">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7759032910244!2d139.7054574!3d35.657892499999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bd004cf15d7%3A0x48899702c1676f1f!2sSHIBUYA%20ONE5!5e0!3m2!1sja!2sjp!4v1785331192948!5m2!1sja!2sjp"
+                className="w-full h-full rounded-lg"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+              ></iframe>
+              
+              <div className="flex justify-center pt-5">
+                <Button href="https://maps.app.goo.gl/AaMQ933J1Kc8zoaL6">地図アプリで見る</Button>
+              </div>
+
+            </div>
+          </Accordion>
 
           <Accordion 
             id="milkyway"
@@ -368,6 +367,33 @@ export default async function Page({ searchParams }) {
               
               <div className="flex justify-center pt-5">
                 <Button href="https://maps.app.goo.gl/yY6Wm8V6AEXcVmq4A?g_st=ic">地図アプリで見る</Button>
+              </div>
+
+            </div>
+          </Accordion>
+
+          <h2 className="font-bold">文京エリア</h2>
+          <Accordion 
+            id="bheadpower"
+            title="📍BUNKYO HEAD POWER - 文京ヘッドパワー"
+            isOpen={open === "bheadpower"}
+          >
+            <div className="flex items-center justify-between mb-2">
+              <p>最寄駅：本郷三丁目駅 （ 徒歩 5分 ）</p>
+              <ShareButton id="bheadpower" />
+            </div>
+
+            <div className="w-full aspect-video">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.657113031278!2d139.7599903!3d35.7100546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188d0c25595ddf%3A0x4b97aa88a9c778c8!2z44CQ5paH5LqsSEVBRFBPV0VS44CR44Op44Kk44OW44OP44Km44K5IOaWh-S6rOODmOODg-ODieODkeODr-ODvA!5e0!3m2!1sja!2sjp!4v1785330532216!5m2!1sja!2sjp"
+                className="w-full h-full rounded-lg"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+              ></iframe>
+              
+              <div className="flex justify-center pt-5">
+                <Button href="https://maps.app.goo.gl/32dakTXJWSpc5fA9A">地図アプリで見る</Button>
               </div>
 
             </div>
