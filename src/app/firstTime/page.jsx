@@ -40,7 +40,7 @@ export default function FirstPage() {
           <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
             <Image
               src="/images/kuu/kuu1.jpg"
-              alt=""
+              alt="kuu1"
               fill
               className="object-cover"
             />
@@ -58,8 +58,8 @@ export default function FirstPage() {
           </p>
           <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
             <Image
-              src="/images/kuu/kuu2.jpg"
-              alt=""
+              src="/images/kuu/kuu2.JPG"
+              alt="kuu2"
               fill
               className="object-cover"
             />
@@ -78,7 +78,7 @@ export default function FirstPage() {
           <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
             <Image
               src="/images/kuu/kuu3.jpg"
-              alt=""
+              alt="kuu3"
               fill
               className="object-cover"
             />
@@ -119,7 +119,7 @@ export default function FirstPage() {
           <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
             <Image
               src="/images/timetree1.jpg"
-              alt=""
+              alt="timetree"
               fill
               className="object-cover"
             />
@@ -137,7 +137,7 @@ export default function FirstPage() {
           <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
             <Image
               src="/images/kuu/kuu4.jpg"
-              alt=""
+              alt="kuu4"
               fill
               className="object-cover"
             />
@@ -155,8 +155,8 @@ export default function FirstPage() {
           </p>
           <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
             <Image
-              src="/images/kuu/kuu6.jpg"
-              alt=""
+              src="/images/kuu/kuu6.JPG"
+              alt="kuu6"
               fill
               className="object-cover"
             />

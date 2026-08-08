@@ -16,7 +16,7 @@ function FirstTime() {
           <Link href="/firstTime">
             <div className="relative w-full aspect-[3/2] rounded-xl overflow-hidden">
               <Image
-                src="/images/firsttime.png"
+                src="/images/firsttime.PNG"
                 alt="初回用画像"
                 fill
                 className="object-cover"
