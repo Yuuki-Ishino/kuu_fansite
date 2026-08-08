@@ -11,7 +11,7 @@ export default function FirstPage() {
         {/* ① ファーストビュー */}
         <div className="text-center space-y-4">
           <p className="text-sm">
-            初めての方へ🔰
+            初めての方へ
           </p>
 
           <h1 className="text-3xl font-bold leading-relaxed">

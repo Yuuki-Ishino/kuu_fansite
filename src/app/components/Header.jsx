@@ -3,7 +3,7 @@ import Hamburger from "./Hamburger";
 
 function Header() {
   const baseNavItems = [
-    { href: "/firstTime", label: "🔰初めての方へ" },
+    { href: "/firstTime", label: "初めての方へ" },
     { href: "/members", label: "メンバー紹介" },
     { href: "/stage", label: "会場一覧" },
     { href: "/#contact", label: "SNS" },
