@@ -8,7 +8,7 @@ export default function FirstPage() {
       <div className="h-[500px] w-full no-bg"></div>
       <div className="max-w-2xl bg-black/90 mx-auto px-5 py-5 space-y-20">
 
-        {/* ① ファーストビュー */}
+        {/* カード */}
         <div className="text-center space-y-4">
           <p className="text-sm">
             初めての方へ
@@ -29,7 +29,7 @@ export default function FirstPage() {
           </p>
         </div>
 
-        {/* ① ファーストビュー */}
+        {/* カード */}
         <div className="text-center space-y-3">
           <h1 className="text-2xl font-bold leading-relaxed mb-20">
             ライブってどんな感じ？
@@ -48,10 +48,10 @@ export default function FirstPage() {
 
         </div>
 
-        {/* ① ファーストビュー */}
+        {/* カード */}
         <div className="text-center space-y-3">
           <h1 className="text-2xl font-bold leading-relaxe mb-20">
-            こんな雰囲気です🎤
+            こんな雰囲気🎤
           </h1>
           <p>
             
@@ -67,7 +67,7 @@ export default function FirstPage() {
 
         </div>
 
-        {/* ① ファーストビュー */}
+        {/* カード */}
         <div className="text-center space-y-3">
           <h1 className="text-2xl font-bold leading-relaxed mb-20">
             会ってみたいと思ったら...
@@ -86,7 +86,7 @@ export default function FirstPage() {
 
         </div>
 
-        {/* ① ファーストビュー */}
+        {/* カード */}
         <div className="text-center space-y-3">
           <h1 className="text-2xl font-bold leading-relaxed">
             まずは会える日を探してみよう🗓
@@ -108,7 +108,7 @@ export default function FirstPage() {
           </div>
         </div>
 
-        {/* ① ファーストビュー */}
+        {/* カード */}
         <div className="text-center space-y-3">
           <h1 className="text-2xl font-bold leading-relaxed">
             行きたい日が見つかった？
@@ -126,7 +126,7 @@ export default function FirstPage() {
           </div>
         </div>
 
-        {/* ① ファーストビュー */}
+        {/* カード */}
         <div className="text-center space-y-3">
           <h1 className="text-2xl font-bold leading-relaxed mb-20">
             あとはチケットを取って待つだけ...
@@ -145,7 +145,7 @@ export default function FirstPage() {
 
         </div>
 
-        {/* ① ファーストビュー */}
+        {/* カード */}
         <div className="text-center space-y-3 relative">
           <h1 className="text-2xl font-bold leading-relaxed">
             そしてライブが終わったら...
@@ -164,7 +164,7 @@ export default function FirstPage() {
           
         </div>
 
-        {/* ① ファーストビュー */}
+        {/* カード */}
         <div className="text-center space-y-3">
           <h1 className="text-2xl font-bold leading-relaxed">
             そして、初めて来てくれた方には...🎁<br />
@@ -183,7 +183,7 @@ export default function FirstPage() {
 
         </div>
 
-        {/* ① ファーストビュー */}
+        {/* カード */}
         <div className="text-center space-y-3">
           <h1 className="text-2xl font-bold leading-relaxed">
             よくある質問💭<br />
