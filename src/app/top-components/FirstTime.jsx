@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import Button from "@/app/components/Button.jsx";
 
@@ -12,19 +13,22 @@ function FirstTime() {
             <h2 className="text-[30px] font-bold mb-[14px]">初めての方へ</h2>
           </div>
 
-          {/* <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden">
-            <Image
-              src="/images/events/stamp.jpg"
-              alt="初回特典の画像"
-              fill
-              className="object-cover"
-            />
-          </div> */}
-
+          <Link href="/firstTime">
+            <div className="relative w-full aspect-[3/2] rounded-xl overflow-hidden">
+              <Image
+                src="/images/firsttime.png"
+                alt="初回用画像"
+                fill
+                className="object-cover"
+              />
+            </div>
+          </Link>
+            
           {/* サブメッセージ */}
-          <div className="mt-4">
-            <p className="text-[20px] leading-[1.8] mb-10">
-              初回特典
+          <div className="text-center mt-4">
+            <p className="text-[20px] leading-[1.8] mb-5">
+              ライブの雰囲気とお得な情報を知れます。<br/>
+              ↓↓↓
             </p>
             <div className="flex justify-center">
               <Button href="/firstTime">MORE</Button>

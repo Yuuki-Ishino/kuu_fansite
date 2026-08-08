@@ -3,7 +3,7 @@ import Link from "next/link";
 
 function EventImage({ src, alt, href }) {
   const image = (
-    <div className="relative w-full aspect-[4.4/3] rounded-lg overflow-hidden">
+    <div className="relative w-full aspect-[3/2] rounded-lg overflow-hidden">
       <Image
         src={src}
         alt={alt}
@@ -33,11 +33,7 @@ const events = [
     alt: "event0726",
     href: "https://x.com/Latte_2025/status/2079530739423703135?s=20",
   },
-  {
-    src: "/images/events/e0729.png",
-    alt: "event0729",
-    href: "https://x.com/Latte_2025/status/2080655326723137985?s=20",
-  },
+  
 ];
 
 export default function Events() {

@@ -4,15 +4,174 @@ import Image from "next/image";
 
 export default function FirstPage() {
   return (
-    <section className="bg-img min-h-screen text-white">
-      <div className="max-w-2xl mx-auto px-5 py-20 space-y-12">
+    <section className="bg-img no-bg min-h-screen text-white">
+      <div className="h-[500px] w-full no-bg"></div>
+      <div className="max-w-2xl bg-black/90 mx-auto px-5 py-5 space-y-20">
 
         {/* ① ファーストビュー */}
-        <div className="text-center space-y-6">
-          <h1 className="text-2xl font-bold leading-relaxed">
-            初めての方へ<br />
+        <div className="text-center space-y-4">
+          <p className="text-sm">
+            初めての方へ🔰
+          </p>
+
+          <h1 className="text-3xl font-bold leading-relaxed">
+            はじめまして。
           </h1>
 
+          <p className="leading-7">
+            SNSで見つけてくれてありがとう。<br />
+            初めてのライブでも大丈夫。<br />
+            会いに来るまでを順番に紹介するよ。
+          </p>
+
+          <p className="font-bold">
+            初めて来てくれた方には特典も🎁
+          </p>
+        </div>
+
+        {/* ① ファーストビュー */}
+        <div className="text-center space-y-3">
+          <h1 className="text-2xl font-bold leading-relaxed mb-20">
+            ライブってどんな感じ？
+          </h1>
+          <p>
+            
+          </p>
+          <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
+            <Image
+              src="/images/kuu/kuu1.jpg"
+              alt=""
+              fill
+              className="object-cover"
+            />
+          </div>
+
+        </div>
+
+        {/* ① ファーストビュー */}
+        <div className="text-center space-y-3">
+          <h1 className="text-2xl font-bold leading-relaxe mb-20">
+            こんな雰囲気です🎤
+          </h1>
+          <p>
+            
+          </p>
+          <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
+            <Image
+              src="/images/kuu/kuu2.jpg"
+              alt=""
+              fill
+              className="object-cover"
+            />
+          </div>
+
+        </div>
+
+        {/* ① ファーストビュー */}
+        <div className="text-center space-y-3">
+          <h1 className="text-2xl font-bold leading-relaxed mb-20">
+            会ってみたいと思ったら...
+          </h1>
+          <p>
+            
+          </p>
+          <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
+            <Image
+              src="/images/kuu/kuu3.jpg"
+              alt=""
+              fill
+              className="object-cover"
+            />
+          </div>
+
+        </div>
+
+        {/* ① ファーストビュー */}
+        <div className="text-center space-y-3">
+          <h1 className="text-2xl font-bold leading-relaxed">
+            まずは会える日を探してみよう🗓
+          </h1>
+          <p className="mb-10">
+            出演: に DD と書いてある日程、場所でライブがあるよ
+          </p>
+          <div className="">
+            <iframe
+              title="カレンダー"
+              src="https://timetreeapp.com/public_calendars/latte/embed/?calendar_name=true&frame_color=%2347b2f7"
+              style={{
+                width: "100%",
+                minHeight: "200px",
+                aspectRatio: "4/5",
+                border: "none",
+              }}
+            ></iframe>
+          </div>
+        </div>
+
+        {/* ① ファーストビュー */}
+        <div className="text-center space-y-3">
+          <h1 className="text-2xl font-bold leading-relaxed">
+            行きたい日が見つかった？
+          </h1>
+          <p className="mb-10">
+            TimeTreeの詳細からチケットサイトにいこう
+          </p>
+          <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
+            <Image
+              src="/images/timetree1.jpg"
+              alt=""
+              fill
+              className="object-cover"
+            />
+          </div>
+        </div>
+
+        {/* ① ファーストビュー */}
+        <div className="text-center space-y-3">
+          <h1 className="text-2xl font-bold leading-relaxed mb-20">
+            あとはチケットを取って待つだけ...
+          </h1>
+          <p>
+            
+          </p>
+          <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
+            <Image
+              src="/images/kuu/kuu4.jpg"
+              alt=""
+              fill
+              className="object-cover"
+            />
+          </div>
+
+        </div>
+
+        {/* ① ファーストビュー */}
+        <div className="text-center space-y-3 relative">
+          <h1 className="text-2xl font-bold leading-relaxed">
+            そしてライブが終わったら...
+          </h1>
+          <p className="mb-10">
+            直接会って話せる特典会があるよ
+          </p>
+          <div className="relative w-full aspect-[2/3] rounded-xl overflow-hidden">
+            <Image
+              src="/images/kuu/kuu6.jpg"
+              alt=""
+              fill
+              className="object-cover"
+            />
+          </div>
+          
+        </div>
+
+        {/* ① ファーストビュー */}
+        <div className="text-center space-y-3">
+          <h1 className="text-2xl font-bold leading-relaxed">
+            そして、初めて来てくれた方には...🎁<br />
+          </h1>
+          <p className="mb-10">
+            お得なスタンプカードがもらえるよ
+          </p>
           <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden">
             <Image
               src="/images/events/stamp.jpg"
@@ -24,175 +183,57 @@ export default function FirstPage() {
 
         </div>
 
-        {/* <div className="space-y-4">
-
-          <Accordion title="🎟 チケット発行の仕方">
-            <div className="mt-5">
-
-              <p className="text-2xl font-bold mb-2">STEP 1</p>
-              <p className="font-semibold mb-1">
-                TimeTreeで行きたい日程を開く。
-              </p>
-              <div className="mb-2">
-                <iframe
-                  title="カレンダー"
-                  src="https://timetreeapp.com/public_calendars/latte/embed/2weeks?calendar_name=true&frame_color=%2347b2f7"
-                  style={{
-                    width: "100%",
-                    minHeight: "200px",
-                    aspectRatio: "4/3",
-                    border: "none",
-                  }}
-                ></iframe>
+        {/* ① ファーストビュー */}
+        <div className="text-center space-y-3">
+          <h1 className="text-2xl font-bold leading-relaxed">
+            よくある質問💭<br />
+          </h1>
+          <div className="text-left">
+            <Accordion title="💬 よくある質問">
+              <div className="space-y-5">
+                <div>
+                  <p className="font-bold">Q. 1人でも大丈夫？</p>
+                  <p>A. 一人で参加する人もよくいるよ</p>
+                </div>
+                <div>
+                  <p className="font-bold">Q. 持ち物は？</p>
+                  <p>スマホ、ドリンク代、ペンライト（貸出あるよ）、楽しむ気持ち</p>
+                </div>
+                <div>
+                  <p className="font-bold">Q. コールできません</p>
+                  <p>A. 見るだけでも全然OK!</p>
+                </div>
+                <div>
+                  <p className="font-bold">Q. 当日券でもいい？</p>
+                  <p>A. もちろん大丈夫だけど、入場がスムーズに行えるのと金額的にお得だから、事前購入がおすすめ</p>
+                </div>
+                <div>
+                  <p className="font-bold">Q. 撮影会とは？</p>
+                  <p>A. ライブはないけど、特典会（お話と撮影）のみの日程だよ</p>
+                </div>
+                <div>
+                  <p className="font-bold">Q. 他にもわからないことが...</p>
+                  <p>A. 気軽にインスタのDMで相談してね</p>
+                </div>
               </div>
-              
-              <p className="pl-4 text-sm ">
-                ※ アプリをまだ入れていない場合は、先にダウンロードしましょう!<br/>
-                ※ ダウンロード済みの方、完了した方はLatteカレンダーをフォローしましょう!
-              </p>
+            </Accordion>
+          </div>
 
-            </div>
-
-            <div className="mt-10">
-
-              <p className="text-2xl font-bold mb-2">STEP 2</p>
-              <p className="font-semibold mb-1">
-                チケットマーク🎟のURLからチケットサイトを開く。
-              </p>
-
-              <div className="relative w-full aspect-[4.2/3] rounded-lg overflow-hidden mb-2">
-                <Image
-                  src="/images/f1.jpg"
-                  alt="e_schedule"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              
-              <p className="pl-4 text-sm ">
-                ※ チケットサイトの新規登録は3分ほどで完了できます。<br/>
-                ※ コンビニ払いよりもクレジットカード決済の方が安くなるのでおすすめ！
-              </p>
-
-            </div>
-
-            <div className="mt-6">
-
-              <p className="text-2xl font-bold mb-2">STEP 3</p>
-              <p className="font-semibold mb-1">
-                決済が完了してQRコードが表示されれば完了!!
-              </p>
-              <p className="pl-4 text-sm ">
-                そのQRコードで入場するのでお忘れなく<br/>
-              </p>
-
-            </div>
-
-          </Accordion>
-
-          <Accordion title="📍 会場までの行き方">
-            <div className="mt-6">
-
-              <p className="text-2xl font-bold mb-2">STEP 1</p>
-              
-              <p className="font-semibold mb-1">
-                会場一覧ページを開く。
-              </p>
-
-              <div className="relative w-full aspect-[3/5] rounded-lg overflow-hidden mb-2">
-                <Image
-                  src="/images/f2.jpg"
-                  alt="e_schedule"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-
-              <p className="pl-4 text-sm ">
-                TimeTreeで会場名を確認したら該当する場所をタップ!<br/>
-                「地図アプリで見る」を押すと簡単に会場の場所を確認できます。
-              </p>
-
-              <div className="mt-5 flex justify-center">
-                <Button href="/stage">会場一覧</Button>
-              </div>
-
-            </div>
-          </Accordion>
-
-          <Accordion title="💭 ライブまでってどんな流れ？雰囲気？">
-            <ul className="space-y-4">
-              <p className="text-xl font-bold mt-6 mb-4">主な流れ</p>
-              <li className="font-semibold">① チケット発行</li>
-              <p className="pl-4">⇨事前に発行しておくことで、入場がスムーズになり、お得に入場することができます。</p>
-              <li className="font-semibold">② 会場へ向かう</li>
-              <li className="font-semibold">③ QR提示で入場</li>
-              <li className="font-semibold">④ ライブを楽しむ</li>
-              <p className="pl-4">⇨各グループが順番に出演します。１グループあたり２〜３曲ほど披露するのが一般的です。</p>
-              <li className="font-semibold">⑤ 特典会でお話できます</li>
-              <p className="pl-4">⇨ライブ後にメンバーと写真を撮ったり話せる時間があります。</p>
-              <br/>
-              
-              <p className="text-xl font-bold mt-6 mb-2">雰囲気</p>
-              <li>・ ライブ開始までは比較的静かに待っている人が多いです。</li>
-              <li>・ お目当てのグループのライブが始まると、前に出て近くで観る人もいれば、後ろでゆっくり観る人もいます。</li>
-              <li>・ コールを一緒にすることでより一層楽しめます。</li>
-              <li>・ 初めての方は後方で様子を見るのもOKです!</li>
-            </ul>
-          </Accordion>
-
-          <Accordion title="👜 持ち物・マナー">
-            <ul className="space-y-2">
-              <p className="text-xl font-bold mb-4">持ち物</p>
-              <li>・ スマホ（QR提示用）</li>
-              <li>・ チケット代・ドリンク代</li>
-              <li>・ ペンライト（貸し出しもあるので任意！）</li>
-              <br/>
-              <p className="text-xl font-bold mt-6 mb-4">マナー</p>
-              <li>・同じ色のペンライトを振る際は縦もしくは横に連続して並ぶのをなるべく避けましょう</li>
-              <li>・お目当てのグループを見終わったら、他の人に見やすい位置を譲りましょう</li>
-            </ul>
-          </Accordion>
-
-          <Accordion title="💬 よくある質問">
-            <div className="space-y-5">
-              <div>
-                <p className="font-bold">Q. 1人でも大丈夫？</p>
-                <p>A. 一人で参加する人もよくいます。</p>
-              </div>
-              <div>
-                <p className="font-bold">Q. コールできません</p>
-                <p>A. 見るだけでも全然OK!</p>
-              </div>
-              <div>
-                <p className="font-bold">Q. 当日券でもいい？</p>
-                <p>A. もちろん大丈夫ですが、入場がスムーズに行えるのと金額的にお得なので、来場者の８割ほどが事前にチケット発行しています。</p>
-              </div>
-              <div>
-                <p className="font-bold">Q. 撮影会とは？</p>
-                <p>A. ライブは行いませんが、特典会（チェキ撮影会）のみの日程になっています。</p>
-              </div>
-              <div>
-                <p className="font-bold">Q. 再入場可能？</p>
-                <p>A. 会場によって再入場時にドリンク代がかかる場所もあるのでスタッフに確認しましょう。</p>
-              </div>
-            </div>
-          </Accordion>
-
-        </div> */}
+        </div>
+        
 
         {/* ③ 下部CTA */}
         <div id="ticket" className="pt-10 text-center space-y-6">
           <h2 className="text-xl font-bold">↓ 次のライブはこちら ↓</h2>
 
-          <div className="pt-">
+          <div >
             <iframe
               title="カレンダー"
               src="https://timetreeapp.com/public_calendars/latte/embed/list?calendar_name=true&frame_color=%2347b2f7"
               style={{
                 width: "100%",
                 minHeight: "400px",
-                aspectRatio: "680 / 720",
+                aspectRatio: "680 / 400",
                 border: "none",
               }}
             ></iframe>
