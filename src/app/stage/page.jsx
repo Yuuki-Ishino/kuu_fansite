@@ -20,7 +20,7 @@ export default async function Page({ searchParams }) {
               style={{
                 width: "100%",
                 minHeight: "400px",
-                aspectRatio: "680 / 720",
+                aspectRatio: "680 / 400",
                 border: "none",
               }}
             ></iframe>

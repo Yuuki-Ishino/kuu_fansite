@@ -45,27 +45,7 @@ export default function memberIntro() {
             color="紫"
             image="/images/members/shino.PNG"
           />
-
-          <TeamCard
-            name="とらまる"
-            subname="Toramaru"
-            color="橙"
-            image="/images/members/toramaru.PNG"
-          />
-
-          <TeamCard
-            name="たいよう"
-            subname="Taiyou"
-            color="黄"
-            image="/images/members/taiyou.PNG"
-          />
-
-          <TeamCard
-            name="かなめ"
-            subname="Kaname"
-            color="緑"
-            image="/images/members/kaname.PNG"
-          />
+          
         </div>
       </div>
     </section>
