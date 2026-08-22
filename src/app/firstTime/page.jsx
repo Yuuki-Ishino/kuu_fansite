@@ -19,9 +19,9 @@ export default function FirstPage() {
           </h1>
 
           <p className="leading-7">
-            SNSで見つけてくれてありがとう。<br />
+            見つけてくれてありがとう。<br />
             初めてのライブでも大丈夫。<br />
-            会いに来るまでを順番に紹介するよ。
+            会えるまでを順番に紹介するよ。
           </p>
 
           <p className="font-bold">

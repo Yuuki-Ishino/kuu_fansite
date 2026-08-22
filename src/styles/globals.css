@@ -25,3 +25,20 @@ section.no-bg {
     background-image: url("./kuu-top1.jpg");
   }
 }
+
+.bg-img2::before {
+  content: "";
+  position: fixed;
+  /* height: 800px; */
+  inset: 0;
+  z-index: -1;
+  background-image: url("./kuu-top2.JPG");
+  background-size: cover;
+  background-position: center;
+}
+
+@media (max-width: 770px) {
+  .bg-img2::before {
+    background-image: url("./kuu-top2.JPG");
+  }
+}
