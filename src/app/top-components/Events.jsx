@@ -27,14 +27,7 @@ function EventImage({ src, alt, href }) {
   );
 }
 
-const events = [
-  {
-    src: "/images/events/e0726.JPG",
-    alt: "event0726",
-    href: "https://x.com/Latte_2025/status/2079530739423703135?s=20",
-  },
-  
-];
+const events = [];
 
 export default function Events() {
   return (
